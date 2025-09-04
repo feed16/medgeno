@@ -1,0 +1,193 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  background: #0f8f60;
+  color: #7b7272;
+}
+
+.logo-section {
+  margin-top: 30px;
+}
+.logo-img {
+  width: 200px;
+}
+
+.about {
+  max-width: 800px;
+  margin: 30px auto;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #ffffff;
+  padding: 0 20px;
+}
+
+.founder { 
+  background-color: #83a098;
+  
+  max-width: 1000px;
+  color: #ffffff;
+
+
+}
+
+.facilities {
+  background: #68a28d;
+  padding: 40px 20px;
+}
+.facilities h2 {
+  color: #000000;
+  margin-bottom: 20px;
+}
+.facility-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 18px;
+}
+.facility {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-decoration: none;
+  color: #097d60;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.facility:hover {
+  background: #176955;
+  color: white;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 15px;
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+
+
+
+/* Appointment Form */
+.appointment-form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #eafaf4;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.appointment-form h2 {
+  color: #097d60;
+  margin-bottom: 20px;
+}
+
+.appointment-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.appointment-form input,
+.appointment-form select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.appointment-form button {
+  padding: 12px;
+  background: #097d60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.appointment-form button:hover {
+  background: #065c48;
+}
+
+
+
+/* Medicine Search */
+.medicine-search {
+  margin: 30px auto;
+  text-align: center;
+}
+.medicine-search h2 {
+  color: #097d60;
+  margin-bottom: 15px;
+}
+.medicine-search input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.medicine-search button {
+  padding: 10px 20px;
+  background: #097d60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* Suggested Medicines */
+.suggested-medicines {
+  padding: 20px;
+}
+.suggested-medicines h3 {
+  color: #097d60;
+  margin-bottom: 15px;
+}
+.medicine-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.medicine-card {
+  background: #fff;
+  padding: 15px;
+  width: 200px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.medicine-card h4 {
+  color: #333;
+  margin-bottom: 8px;
+}
+.medicine-card p {
+  margin-bottom: 10px;
+  color: #555;
+}
+.medicine-card button {
+  padding: 8px 15px;
+  background: #097d60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.medicine-card button:hover {
+  background: #065c48;
+}
+
+
+.medicine-card img.medicine-img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Doctor Appointment - Med Geno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Logo -->
+  <section class="logo-section">
+    <img src="med geno.jpg" alt="Med Geno Logo" class="logo-img">
+  </section>
+
+  <!-- Appointment Form -->
+  <section class="appointment-form">
+    <h2>Book a Doctor Appointment</h2>
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="number" name="age" placeholder="Age" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      
+      <select name="specialty" required>
+        <option value="">Select Doctor Specialty</option>
+        <option value="cardiologist">Cardiologist</option>
+        <option value="dermatologist">Dermatologist</option>
+        <option value="pediatrician">Pediatrician</option>
+        <option value="orthopedic">Orthopedic</option>
+        <option value="general">General Physician</option>
+      </select>
+
+      <input type="date" name="date" required>
+      <input type="time" name="time" required>
+      
+      <button type="submit">Book Appointment</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Med Geno | Bringing healthcare to everyone</p>
+  </footer>
+</body>
+</html>

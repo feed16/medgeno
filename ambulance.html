@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency Ambulance - Med Geno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Logo -->
+  <section class="logo-section">
+    <img src="med geno.jpg" alt="Med Geno Logo" class="logo-img">
+  </section>
+
+  <!-- Ambulance Booking Form -->
+  <section class="appointment-form">
+    <h2>Book an Emergency Ambulance</h2>
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <input type="text" name="location" placeholder="Pickup Location" required>
+
+      <select name="ambulance-type" required>
+        <option value="">Select Ambulance Type</option>
+        <option value="bls">Basic Life Support (BLS)</option>
+        <option value="als">Advanced Life Support (ALS)</option>
+        <option value="icu">ICU Ambulance</option>
+        <option value="neonatal">Neonatal Ambulance</option>
+      </select>
+
+      <input type="date" name="date" required>
+      <input type="time" name="time" required>
+      
+      <button type="submit">Book Ambulance</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Med Geno | Bringing healthcare to everyone</p>
+  </footer>
+</body>
+</html>
